@@ -1,6 +1,7 @@
 import streamlit as st
 from PIL import Image, ImageFilter
 import numpy as np
+import io
 
 
 # 1. Vintage Filter
